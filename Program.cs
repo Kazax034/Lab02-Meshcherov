@@ -25,3 +25,28 @@ string firstName = Console.ReadLine();
 char initial = firstName[0];
 
 Console.WriteLine($"{surname} {initial}.");
+
+Console.WriteLine();
+
+Console.WriteLine("Проверка TryParse");
+
+Console.Write("Введите целое число: ");
+string intInput = Console.ReadLine();
+
+bool intResult = int.TryParse(intInput, out int number);
+
+Console.WriteLine($"Успешно: {intResult}, значение: {number}");
+
+Console.Write("Введите дробное число: ");
+string doubleInput = Console.ReadLine();
+
+bool doubleResult = double.TryParse(doubleInput, out double decimalNumber);
+
+Console.WriteLine($"Успешно: {doubleResult}, значение: {decimalNumber}");
+
+Console.Write("Введите дату (дд.мм.гггг): ");
+string dateInput = Console.ReadLine();
+
+bool dateResult = DateTime.TryParse(dateInput, out DateTime date);
+
+Console.WriteLine($"Успешно: {dateResult}, значение: {date}");
