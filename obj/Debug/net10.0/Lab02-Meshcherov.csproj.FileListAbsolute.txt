@@ -12,3 +12,4 @@ C:\Users\damir\Documents\Lab02-Meshcherov\obj\Debug\net10.0\refint\Lab02-Meshche
 C:\Users\damir\Documents\Lab02-Meshcherov\obj\Debug\net10.0\Lab02-Meshcherov.pdb
 C:\Users\damir\Documents\Lab02-Meshcherov\obj\Debug\net10.0\Lab02-Meshcherov.genruntimeconfig.cache
 C:\Users\damir\Documents\Lab02-Meshcherov\obj\Debug\net10.0\ref\Lab02-Meshcherov.dll
+C:\Users\damir\Documents\Lab02-Meshcherov\obj\Debug\net10.0\Lab02-Meshcherov.sourcelink.json
