@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lab02-Meshcherov")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0a55703312dbbb962475d2cde79ba01cac1473ba")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d187d262caf69acd21c3db0049862f4e1469c684")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lab02-Meshcherov")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lab02-Meshcherov")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
